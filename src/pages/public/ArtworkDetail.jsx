@@ -59,11 +59,13 @@ export default function ArtworkDetail() {
             </span>
           )}
         </div>
-        <div className="body" ref={bodyRef}>
-          {data.description.split(/\n\n+/).map((paragraph, i) => (
-            <p key={i}>{paragraph}</p>
-          ))}
-        </div>
+        {data.description && (
+          <div className="body" ref={bodyRef}>
+            {data.description.split(/\n\n+/).map((paragraph, i) => (
+              <p key={i}>{paragraph}</p>
+            ))}
+          </div>
+        )}
       </div>
       {lightbox && (
         <Lightbox src={data.image_url} alt={data.title} onClose={() => setLightbox(false)} />

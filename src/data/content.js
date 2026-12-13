@@ -423,4 +423,15 @@ export const artworks = [
     exhibition_id: 1,
     created_at: "2026-06-24 21:41:50",
   },
+  // 作品《斧头》，作者：fyb，所属展览：城市建筑
+  {
+    id: 29,
+    title: "斧头",
+    description: "",
+    image_url: "/images/futou.jpg",
+    year: 2026,
+    artist_id: 4,
+    exhibition_id: 6,
+    created_at: "2026-12-13 15:00:00",
+  },
 ];
